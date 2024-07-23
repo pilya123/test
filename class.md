@@ -1,4 +1,4 @@
-Kristian	
-Germany	
-Meta Front-End course
+Alex	
+Ukraine
+Meta Front-End course +
 
